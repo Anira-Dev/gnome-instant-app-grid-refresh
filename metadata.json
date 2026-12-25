@@ -1,0 +1,12 @@
+{
+    "uuid": "instant-app-grid-refresh@anira.local",
+    "name": "Instant App Grid Refresh",
+    "description": "Refresh the GNOME Shell App Grid promptly after apps are installed, removed, or hidden instead of waiting for the 20-second deferred timer or opening the App Grid twice.",
+    "shell-version": [
+        "48",
+        "49",
+        "50",
+        "51"
+    ],
+    "version": 1
+}
